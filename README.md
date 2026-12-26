@@ -1,26 +1,20 @@
 # Right Now
 
-A calm state micro-intervention app that provides instant, low-friction access to scientifically grounded exercises (30s-5m) to help regulate your mental and emotional state in the moment.
+**How do you feel?** Pick one of eight answers and Right Now suggests a short guided exercise. Sessions range from 30 seconds to five minutes, with no sign-up or onboarding.
 
-![App Screenshot](docs/screenshot.png)
+<img src="docs/screenshot.png" width="260" alt="Right Now home screen with eight choices, including anxious, overwhelmed, restless and tense">
 
-## Features
+## A minute inside the app
 
-- **Instant access** - No accounts, no onboarding, just immediate help
-- **State-based navigation** - Choose how you feel and get matched exercises
-- **Offline-capable** - Works without internet after first load
-- **Installable PWA** - Add to your home screen for native app experience
+Choose **Overwhelmed** and the app suggests paced breathing. Pick one minute and follow the expanding and contracting circle. Other choices lead to exercises such as grounding or a quick muscle release.
 
-## Supported States
+I wanted the first screen to ask a question people could answer without knowing the names of any exercises. Each choice has a default exercise, and some let you narrow it down. For example, **Anxious** offers different paths for feeling panicky and getting caught in a thought loop.
 
-- Anxious
-- Overwhelmed
-- Angry
-- Restless
-- Low
-- Foggy
-- Overstimulated
-- Tense
+## Designed for repeat use
+
+- Install the web app on your home screen. It works offline after the first load.
+- Preferences stay on the device. The app has no accounts, analytics or tracking.
+- The interface uses Preact and Tailwind CSS. Vite builds the app and its service worker.
 
 ## Development
 
@@ -37,16 +31,3 @@ npm run build
 # Preview production build
 npm run preview
 ```
-
-## Tech Stack
-
-- Preact
-- Vite
-- Tailwind CSS
-- PWA (vite-plugin-pwa)
-
-## Privacy
-
-- No accounts required
-- Data stored locally only
-- No analytics or tracking
